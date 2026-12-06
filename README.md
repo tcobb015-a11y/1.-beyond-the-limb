@@ -23,3 +23,6 @@ Stories are summarized in original wording and linked to their original publishe
 4. Open Bionics, Jose: https://openbionics.com/bionic-arm-for-amputees-jose-hero-pro/
 5. CNN Newsource reporting on MIT's bionic leg research and Amy Pietrafitta: https://kioncentralcoast.com/health/cnn-health/2024/07/01/bionic-leg-restores-natural-walking-speeds-and-steps-i-didnt-feel-like-my-leg-had-been-amputated/
 6. Ottobock, Réka and Genium X3 (video): https://www.youtube.com/watch?v=6_43A-pOBKo
+
+
+Deployment workflow: GitHub Actions is configured to enable the Pages site and publish the repository root automatically on updates to `main`.
