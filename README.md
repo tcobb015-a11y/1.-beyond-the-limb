@@ -26,3 +26,4 @@ Stories are summarized in original wording and linked to their original publishe
 
 
 Deployment workflow: GitHub Actions is configured to enable the Pages site and publish the repository root automatically on updates to `main`.
+
